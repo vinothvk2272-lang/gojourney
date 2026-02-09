@@ -1,5 +1,5 @@
 # gojourney
-Go Journey Website 
+Go Journey Website
 <!DOCTYPE html>
 <html lang="en">
 <head>
